@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "published": "2026-12-03",
+  "notes": "\u2022 First release: keeps Microsoft Teams' sound on the speakerbar instead of the monitor's speakers.\n\u2022 Watches for Teams (new Teams and classic Teams) and switches Windows' Default Device and Default Communications Device to the speakerbar when Teams starts - and, by default, keeps it there while Teams is open, so a monitor waking up can't steal the sound mid-meeting.\n\u2022 Unmutes the speakerbar and makes sure its volume isn't too low when Teams starts.\n\u2022 Simple window for people who don't like computers: one status line, Fix My Sound, Play Test Sound and a big Hands Off button that stops Audio Scout changing anything until it's turned back on.\n\u2022 Diagnostics window for testing and support: every playback device with its connection, kind, state, volume and defaults; test sound per device; Pretend Teams Just Started; a timed event list; Copy / Save Report.\n\u2022 One file, no installer: \"Keep Audio Scout Running on This PC\" sets it up to start at every sign-in (no admin needed). AudioScout.exe /install /silent for RMM roll-outs.\n\u2022 Every setting takes effect immediately; every button and box has a detailed tooltip. Keeps itself up to date from GitHub.",
+  "exe": "https://raw.githubusercontent.com/Dialsoft/audioscout-releases/main/AudioScout.exe",
+  "sha256": "0bbed63a88a7b20f93f09951eeec664467ae8aa7a7ab3f3404d74c70f3ceefe7",
+  "size": 677376
+}
